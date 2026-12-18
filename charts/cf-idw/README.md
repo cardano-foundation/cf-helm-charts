@@ -115,6 +115,7 @@ This is an overview of the configurable values for the Helm chart. These values 
 | `keria.image.repository` | Docker repository for the image | String | `cardanofoundation/cf-idw-keria` |
 | `keria.image.tag`    | Tag of the image                   | String | `main`          |
 | `keria.logLevel`     | Log level for the service          | String | `INFO`          |
+| `keria.baserMapSize` | LMDB map size in bytes for the keria Baser database (its hard size ceiling) | String | `4294967296` |
 | `keria.ports`        | Ports on which the service listens | Array of integers | `[3901, 3902, 3903]` |
 | `keria.ingress.enabled` | Enable or disable ingress       | Boolean| `true`          |
 | `keria.ingress.hosts` | subdomains-to-service-port that will be use as prefix for the ingress, preprended to each `ingressTLDs` | Array of objects | `[{"name": "keria", "port": 3901}, {"name": "keria-ext", "port": 3902}, {"name": "keria-boot", "port": 3903}]` |

@@ -75,6 +75,7 @@ keria:
   logLevel: "INFO"
   allowIntroductions: true
   remoteSigning: true
+  baserMapSize: "4294967296"
   ports:
     - 3901
     - 3902
