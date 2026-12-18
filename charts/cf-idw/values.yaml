@@ -76,6 +76,7 @@ keria:
   allowIntroductions: true
   remoteSigning: true
   keriaESSR: true
+  baserMapSize: "4294967296"
   ports:
     - 3901
     - 3902

@@ -77,6 +77,8 @@ spec:
               value: {{ .remoteSigning | default "true" | quote }}
             - name: KERIA_ESSR
               value: {{ .keriaESSR | default "true" | quote }}
+            - name: KERI_BASER_MAP_SIZE
+              value: {{ .baserMapSize | default "4294967296" | quote }}
           image: "{{ .image.repository }}:{{ .image.tag }}"
           command: ["keria", "start", "--loglevel", "$(LOG_LEVEL)", "--config-file", "backer-oobis", "--config-dir", "./scripts"]
           ports:
